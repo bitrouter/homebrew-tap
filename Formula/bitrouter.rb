@@ -1,25 +1,25 @@
 class Bitrouter < Formula
   desc "BitRouter: an LLM API router. CLI + assembly library."
   homepage "https://github.com/bitrouter/bitrouter"
-  version "1.0.0-alpha.31"
+  version "1.0.0-alpha.32"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-alpha.31/bitrouter-aarch64-apple-darwin.tar.xz"
-      sha256 "81b9a3513a070acb530ed84cc034abb3abd7e0f5cb773d0807be1aabd9d40e84"
+      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-alpha.32/bitrouter-aarch64-apple-darwin.tar.xz"
+      sha256 "95527d90ce1c82a4b54391919282279f80b6f3fc4e163a7d8b287f13dd13e48c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-alpha.31/bitrouter-x86_64-apple-darwin.tar.xz"
-      sha256 "b8a61442c641b64737e598a017c6c7247aa8eb7941b6e34ca8b55f5ac52f2c60"
+      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-alpha.32/bitrouter-x86_64-apple-darwin.tar.xz"
+      sha256 "b858786838a7f051b3faf0ffcf6c271d154a8ee6207e5fb273da867a0216dbd4"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-alpha.31/bitrouter-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "a9a7768aaeb299039a4da698a5cea1e40a67aea331361d0cd58f0c6cec07de8a"
+      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-alpha.32/bitrouter-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "19489219aa768ed7f12132723e7aac4f466f4dd3b882a3d389b7deebc463ee80"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-alpha.31/bitrouter-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "a5d416d237832e4b4fcd510006cc6715f317790e756186fc1e5bf6b8e389c2e2"
+      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-alpha.32/bitrouter-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "fca2c7d2e7cfaefc22ce72c0bec9f35b98013cb98b228d7a59e930ba8282f9c5"
     end
   end
   license "Apache-2.0"
