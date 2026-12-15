@@ -1,65 +1,28 @@
 class Bitrouter < Formula
-  desc "BitRouter: an LLM API router. CLI + assembly library."
+  desc "BitRouter model gateway, routing service and operator CLI"
   homepage "https://github.com/bitrouter/bitrouter"
-  version "1.0.0-alpha.33"
-  if OS.mac?
-    if Hardware::CPU.arm?
-      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-alpha.33/bitrouter-aarch64-apple-darwin.tar.xz"
-      sha256 "1e1b0de53c3181f8fcfd2395d0a2ea4fb5a5866531f6a951289f65d1e69be65f"
-    end
-    if Hardware::CPU.intel?
-      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-alpha.33/bitrouter-x86_64-apple-darwin.tar.xz"
-      sha256 "1d49d1a9329998de42fd274e8937ed43f2cb329885f67710c552994b1e6cdf23"
-    end
+  version "1.0.0-beta.4"
+  if OS.mac? && Hardware::CPU.arm?
+    url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-beta.4/bitrouter-aarch64-apple-darwin.tar.xz"
+    sha256 "8c57dbd2419979832980d9738f43e73be3855fb6b3128ba8f6085807e4679382"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-alpha.33/bitrouter-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "5804bca8ca56ce72de3ea84c6cc9052c5b7be872c49e0f1dbac28c0fd4e7b926"
+      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-beta.4/bitrouter-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "103fbc0d94091406d3b72e9f6b444746326787796bd91225ad6da2b695edb9db"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-alpha.33/bitrouter-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "c4e4772f37cdf98ece59899c10dfa0fdcf4d3272b2b948823d61c5af1b8185b0"
+      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-beta.4/bitrouter-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "35b090d3067f76c8f5e4c18a1ed076e6758e51fd5a356ebf5e6ec581a751c9b9"
     end
   end
   license "Apache-2.0"
 
   BINARY_ALIASES = {
-    "aarch64-apple-darwin":              {
-      bro: [
-        "bitrouter",
-      ],
-    },
-    "aarch64-unknown-linux-gnu":         {
-      bro: [
-        "bitrouter",
-      ],
-    },
-    "x86_64-apple-darwin":               {
-      bro: [
-        "bitrouter",
-      ],
-    },
-    "x86_64-pc-windows-gnu":             {
-      "bro.exe": [
-        "bitrouter.exe",
-      ],
-    },
-    "x86_64-unknown-linux-gnu":          {
-      bro: [
-        "bitrouter",
-      ],
-    },
-    "x86_64-unknown-linux-musl-dynamic": {
-      bro: [
-        "bitrouter",
-      ],
-    },
-    "x86_64-unknown-linux-musl-static":  {
-      bro: [
-        "bitrouter",
-      ],
-    },
+    "aarch64-apple-darwin":      {},
+    "aarch64-unknown-linux-gnu": {},
+    "x86_64-pc-windows-gnu":     {},
+    "x86_64-unknown-linux-gnu":  {},
   }.freeze
 
   def target_triple
@@ -79,16 +42,13 @@ class Bitrouter < Formula
 
   def install
     if OS.mac? && Hardware::CPU.arm?
-      bin.install "bro"
-    end
-    if OS.mac? && Hardware::CPU.intel?
-      bin.install "bro"
+      bin.install "bitrouter"
     end
     if OS.linux? && Hardware::CPU.arm?
-      bin.install "bro"
+      bin.install "bitrouter"
     end
     if OS.linux? && Hardware::CPU.intel?
-      bin.install "bro"
+      bin.install "bitrouter"
     end
 
     install_binary_aliases!
