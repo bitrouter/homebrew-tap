@@ -1,19 +1,19 @@
 class Bitrouter < Formula
   desc "BitRouter model gateway, routing service and operator CLI"
   homepage "https://github.com/bitrouter/bitrouter"
-  version "1.0.0-beta.8"
+  version "1.0.0-beta.9"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-beta.8/bitrouter-aarch64-apple-darwin.tar.xz"
-    sha256 "54542f925b5050fc6033896465c99215919e13095c515020c24fb01fc1df0a26"
+    url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-beta.9/bitrouter-aarch64-apple-darwin.tar.xz"
+    sha256 "96e1edab13ca2c779589564ba2dc2b176c3c38259ccc91df3ba70e82857d6236"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-beta.8/bitrouter-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "1c9a7566970c94715bba37ddde2b8e236caf8adf567bd5956c9ca5741d39e6ea"
+      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-beta.9/bitrouter-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "76d3cf7d191ca78482ef9184f55d314f7243cdbefd0af5cb81cb0ff0d5d6d3b5"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-beta.8/bitrouter-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "f0b1365b9dba60ec2f324a27bf079f07427c248d091781f3c5ecb75fea053bc0"
+      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-beta.9/bitrouter-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "754607c6868de04be49819581f84af3daa76343ff4549615958574c813428b7f"
     end
   end
   license "Apache-2.0"
