@@ -1,21 +1,21 @@
 class BitrouterBro < Formula
   desc "Local headless agent harness for the BitRouter gateway"
   homepage "https://github.com/bitrouter/bitrouter"
-  version "1.0.0-beta.8"
+  version "1.0.0-beta.9"
   license "Apache-2.0"
   depends_on "bitrouter/tap/bitrouter"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-beta.8/bitrouter-bro-aarch64-apple-darwin.tar.xz"
-    sha256 "2da5685a861f1d266aadca08a6eeec9595855c53c3b0ad4f5da21f618ef48211"
+    url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-beta.9/bitrouter-bro-aarch64-apple-darwin.tar.xz"
+    sha256 "8411858a543e88b82cb3ec628bbbf152db09c6441950203c1b8b145681e4f912"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-beta.8/bitrouter-bro-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "93b37f7639aca2296a0a830d65c2eca1291ca5822e40f0e6b25dee323d6bde57"
+      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-beta.9/bitrouter-bro-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "55f267b744e2c050ba1f4194598bc0273c1fe0dec2a61af0c411ed6efcb12b33"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-beta.8/bitrouter-bro-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "37e59e3b67e1da3625d739321925f6c9a3435d3a85711a96806cdb1291eb16b7"
+      url "https://github.com/bitrouter/bitrouter/releases/download/v1.0.0-beta.9/bitrouter-bro-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "802e14daddf78e7f4935cc46601a1a4b55c9dde2979f2d8170497e1062ddd2f2"
     end
   end
 
